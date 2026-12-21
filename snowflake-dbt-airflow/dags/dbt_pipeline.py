@@ -11,7 +11,7 @@ with DAG(
     schedule=None,
     catchup=False
 ):
-    ## Staging Group
+    ## Staging Group 
     with TaskGroup(group_id="staging_group"):
         staging_models = ["stg_customer", "stg_lineitem", "stg_nation", "stg_orders", "stg_part", "stg_partsupp", "stg_region" ,"stg_supplier"]
         run_tasks = [] 
